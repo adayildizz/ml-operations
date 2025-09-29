@@ -1,0 +1,6 @@
+outs:
+- md5: 5e1eba7765ced98df09a027c7ac37596
+  size: 16803488
+  isexec: true
+  hash: md5
+  path: model.weights.h5
